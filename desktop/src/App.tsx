@@ -1,4 +1,4 @@
-import { Desktop } from '@/desktop/Desktop'
+import { Desktop } from './desktop/Desktop'
 
 function App() {
   return <Desktop />
